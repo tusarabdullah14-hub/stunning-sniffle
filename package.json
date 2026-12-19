@@ -1,0 +1,16 @@
+{
+  "name": "eub-stranger",
+  "version": "1.0.0",
+  "description": "EUB Stranger - anonymous 1-on-1 text chat for European University of Bangladesh",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
